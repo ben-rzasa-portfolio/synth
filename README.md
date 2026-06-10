@@ -2,7 +2,7 @@
 
 Ben Rzasa
 
-## What Was Done
+## What was done
 
 Wrote `synth.py`, a monophonic MIDI soft synthesizer in Python using 
 `mido`/`python-rtmidi` for MIDI input and `sounddevice` for audio output
@@ -25,7 +25,7 @@ Bonus features implemented:
 - `--polyphony`: enable polyphonic playback (mixes all active voices, soft-clips output)
 - MIDI KEY ON velocity: note amplitude scaled by velocity
 
-## How it Went
+## How it went
 
 The synth code itself was straightforward. The main challenge was ensuring the 
 envelope and phase state updated sample-by-sample inside the audio callback 
